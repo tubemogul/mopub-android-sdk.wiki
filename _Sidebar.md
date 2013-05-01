@@ -1,15 +1,15 @@
-**[[Home]]**
+**[[Home]]**  
 **[[Getting Started]]**
 
 **Integrating the MoPub SDK**
-  - [[Integrating Banner Ads|Banner-Integration]]
-  - [[Integrating Interstitial Ads|Interstitial-Integration]]
-  - [[Conversion Tracking|Conversion-Tracking]]
+  - [[Integrating Banner Ads|Banner Integration]]
+  - [[Integrating Interstitial Ads|Interstitial Integration]]
+  - [[Conversion Tracking]]
 
 **Integrating with Third Party Networks**
-  - [[Integrating Supported Ad Networks|Integrating-Third-Party-Ad-Networks]]
-  - [[Writing Custom Events|Custom-Events]]
+  - [[Integrating Supported Ad Networks|Integrating Third Party Ad Networks]]
+  - [[Writing Custom Events|Custom Events]]
 
 **Other**
-  - [[Facebook Ads|Facebook-Ads]]
-  - [[Data Passing|Data-Passing]]
+  - [[Facebook Ads]]
+  - [[Data Passing]]
