@@ -29,4 +29,4 @@ If you plan to use AdMob or Millennial Media, you will need to integrate their S
 
 ## Displaying Ads
 
-Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the [Banner Ads|Banner Integration] or [Interstitial Ads|Interstitial Integration] pages.
+Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the [[Banner Ads|Banner Integration]] or [[Interstitial Ads|Interstitial Integration]] pages.
