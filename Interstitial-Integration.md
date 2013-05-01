@@ -83,7 +83,7 @@ public class ExampleActivity extends Activity implements InterstitialAdListener 
 }
 ```
 
-See InterstitialsTab.java from the SimpleAdsDemo for a full example.
+See `InterstitialsTab.java` from `mopub-sample` for a full example.
 
 #### 4. Callbacks
 Implementing the `InterstitialAdListener` interface allows you to be notified of the following events:
