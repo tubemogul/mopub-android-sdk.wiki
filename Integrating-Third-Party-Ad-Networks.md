@@ -8,7 +8,6 @@ We offer 'plug-and-play' solutions for [AdMob](http://admob.com), [Chartboost](h
 
 Our drop-in code allows you to serve a variety of ads without ever managing outside SDKs. However, if you still feel the need to integrate native ad networks such as Google AdMob or Millennial Media, we've provided an easy solution.
 
-### Steps
 #### 1. Add the network adapter files to your project
 
 The `extras/com/mopub/mobileads/networkadapters` and `extras/com/mopub/mobileads/customeventclasses` folders contains a set of network adapters; simply copy the ones you want into `com.mopub.mobileads` in your `src/` directory. Currently, our SDK supports the following third-party ad types:
