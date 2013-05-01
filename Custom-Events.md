@@ -14,7 +14,7 @@ Custom events allow you to support native ad networks not bundled with the MoPub
 
 5.    (Optional) Notify the listener object of other ad lifecycle events via the corresponding methods on `CustomEventBannerListener`.
 
-    `public void onBannerClicked();`
+    `public void onBannerClicked();`  
     `public void onLeaveApplication();`
 
 6.    (Optional) Override the `onInvalidate()` method of `CustomEventBanner` if your custom event requires any sort of cleanup.
