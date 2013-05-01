@@ -44,32 +44,39 @@ public class ExampleActivity extends Activity implements InterstitialAdListener 
     MoPubInterstitial mInterstitial;
 
     @Override
-    public void onCreate(Bundle savedInstanceState) {
+    protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.main);
         mInterstitial = new MoPubInterstitial(this, YOUR_INTERSTITIAL_AD_UNIT_ID_HERE);
-    }
-
-    // Other code...
-
-    public void showInterstitial() {
-        // Register your activity as a listener prior to loading the ad.
         mInterstitial.setInterstitialAdListener(this);
         mInterstitial.load();
     }
 
-    public void onInterstitialLoaded(MoPubInterstitial interstitial) {
-        if (interstitial.isReady()) interstitial.show();
-        else {
-            // Other code
-        }
-   }
-
     @Override
     protected void onDestroy() {
-        interstitial.destroy();
+        mInterstitial.destroy();
         super.onDestroy();
     }
+
+    // Other code...
+
+    @Override
+    public void onInterstitialLoaded(MoPubInterstitial interstitial) {
+        if (interstitial.isReady()) {
+            mInterstitial.show();
+        } else {
+            // Other code
+        }
+    }
+
+    @Override
+    public void onInterstitialFailed(MoPubInterstitial interstitial, MoPubErrorCode errorCode) {}
+
+    @Override
+    public void onInterstitialShown(MoPubInterstitial interstitial) {}
+
+    @Override
+    public void onInterstitialDismissed(MoPubInterstitial interstitial) {}
 }
 ```
 
