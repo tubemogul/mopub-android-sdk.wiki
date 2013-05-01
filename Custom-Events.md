@@ -21,7 +21,7 @@ Custom events allow you to support native ad networks not bundled with the MoPub
 
     Once you've completed these steps, the MoPub SDK will be able to cause your `CustomEventBanner` subclass to be instantiated at the proper time while your application is running. You do not need to instantiate any of these subclasses in your application code. **Note:** the MoPub SDK will cause a new `CustomEventBanner` object to be instantiated on every ad call, so you can safely make changes to the custom event object's internal state between calls.
 
-Note: You may get a ClassNotFoundException if your application extends Activity or has a specified name in the manifest.  You can avoid the error if you move the custom event file into the MoPub SDK folder (e.g. `com.mopub.mobileads.YourAdapterName`).
+**Note:** You may get a ClassNotFoundException if your application extends Activity or has a specified name in the manifest.  You can avoid the error if you move the custom event file into the MoPub SDK folder (e.g. `com.mopub.mobileads.YourAdapterName`).
 
 ## Quick Start for Interstitials
 
