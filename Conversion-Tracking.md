@@ -27,7 +27,7 @@ The conversion tracking network event only happens once.  A preference variable 
 
 If your application already reports installs to your own server, you can choose to use our server-side conversion tracking API instead of bundling this logic in your app. 
 
-To ensure user privacy, we require that you hash the true device ID before sending it to MoPub. Below is an sample Python implementation that creates a MoPub-specific hash of the device identifier.
+To ensure user privacy, we require that you hash the true device ID before sending it to MoPub. Below is a sample Python implementation that creates a MoPub-specific hash of the device identifier.
 
 ```python
 import hashlib
