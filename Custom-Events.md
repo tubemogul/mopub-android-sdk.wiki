@@ -8,7 +8,7 @@ Custom events allow you to support native ad networks not bundled with the MoPub
 
 3.    When your ad loads successfully, you must notify MoPub of the event and display your ad by calling the `onBannerLoaded(View)` method on the `CustomEventBannerListener` object (passed in `loadAd`).
 
-4.    Similarly, you must notify the `CustomEventBannerListener` object when your ad fails to load by calling the `onBannerFailed(MoPubErrorCode)` method on the listener object. You should pass a suitable MoPubErrorCode constant (see MoPubErrorCode.java).
+4.    Similarly, you must notify the `CustomEventBannerListener` object when your ad fails to load by calling the `onBannerFailed(MoPubErrorCode)` method on the listener object. You should pass a suitable MoPubErrorCode constant (see `MoPubErrorCode.java`).
 
 5.    (Optional) Notify the listener object of other ad lifecycle events via the corresponding methods on `CustomEventBannerListener`.
 
