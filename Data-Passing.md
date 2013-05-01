@@ -8,7 +8,7 @@ Pass the keywords from your app to MoPub as a comma-separated list in the ad vie
 They should be formatted as key/value pairs (e.g. m_age:24). You can use any characters except "&" and "=".
 
 ```java
-MoPubView moPubView = (MoPubView) findViewById(R.id.adview);
+MoPubView moPubView = (MoPubView) findViewById(R.id.mopubview);
 moPubView.setAdUnitId("AD_UNIT_ID");
 moPubView.setKeywords("m_age:24,m_gender:m,m_marital:single");
 moPubView.loadAd();
