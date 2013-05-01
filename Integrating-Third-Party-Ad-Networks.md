@@ -11,16 +11,16 @@ Our drop-in code allows you to serve a variety of ads without ever managing outs
 ### Steps
 #### 1. Add the network adapter files to your project
 
-The `extras/com/mopub/mobileads/networkadapters` folder contains a set of network adapters; simply copy the ones you want into `com.mopub.mobileads` in your `src/` directory. Currently, our SDK supports the following third-party ad types:
+The `extras/com/mopub/mobileads/networkadapters` and `extras/com/mopub/mobileads/customeventclasses` folders contains a set of network adapters; simply copy the ones you want into `com.mopub.mobileads` in your `src/` directory. Currently, our SDK supports the following third-party ad types:
 
 * Google AdMob
-* (i) Google AdMob banner ads (`GoogleAdMobAdapter.java`)
-* (ii) Google AdMob interstitial ads (`GoogleAdMobInterstitialAdapter.java`)
-* Millennial Media (**minimum SDK version requirement: 4.5**)
-* (i) banner ads (`MillennialAdapter.java`)
-* (ii) interstitial ads (`MillennialInterstitialAdapter.java`)
+ * banner ads (`GoogleAdMobAdapter.java`)
+ * interstitial ads (`GoogleAdMobInterstitialAdapter.java`)
+* Millennial Media (**minimum SDK version requirement: 5.0**)
+ * banner ads (`MillennialBanner.java`)
+ * interstitial ads (`MillennialInterstitial.java`)
 * Chartboost
-* (ii) interstitial ads (`ChartboostInterstitial.java`)
+ * interstitial ads (`ChartboostInterstitial.java`)
 
 #### 2. Link the native SDKs
 Incorporate the native SDKs into your project. This typically involves copying a .jar file to your `libs/` directory and adding an entry to your build path. Specific instructions can be found by visiting the ad networks' developer pages.
