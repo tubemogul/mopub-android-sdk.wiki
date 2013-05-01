@@ -6,7 +6,7 @@ Simple ways to integrate the MoPub SDK into your Android projects.  Check out th
 
 #### 1. Add the source files to your project
 
-See the instructions on how to integrate the mopub-android-sdk library project: [[Getting Started]].
+See the instructions on how to integrate the mopub-sdk library project: [[Getting Started]].
 
 #### 2. Modify your AndroidManifest.xml file
 
