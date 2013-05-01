@@ -60,7 +60,7 @@ The serverExtras Map is populated with data entered in the MoPub web interface. 
 
 ## Existing Custom Event Classes
 
-We have implemented support for several third-party networks using the Custom Event framework. They can be found in the `/extras/src/com/mopub/mobileads/customeventclasses/` directory and can be used as a starting point for your own Custom Event implementations.
+We have implemented support for several third-party networks using the Custom Event framework. They can be found in the `extras/src/com/mopub/mobileads/customeventclasses/` directory and can be used as a starting point for your own Custom Event implementations.
 
 ***
 
