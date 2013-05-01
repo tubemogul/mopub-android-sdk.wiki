@@ -1,6 +1,6 @@
 The MoPub SDK can mediate any ad network through our server-to-server partners, adapters, and custom events capabilities. A full list of supported networks can be found [here](http://www.mopub.com/products/ad-network-mediation/).
 
-We offer 'plug-and-play' solutions for [AdMob](http://admob.com), [iAd](http://advertising.apple.com), [Chartboost](https://chartboost.com), and [Millennial Media](http://millennialmedia.com). To set these integrations up, follow these instructions.
+We offer 'plug-and-play' solutions for [AdMob](http://admob.com), [Chartboost](https://chartboost.com), and [Millennial Media](http://millennialmedia.com). To set these integrations up, follow these instructions.
 
 # Integration Guide for Android
 
