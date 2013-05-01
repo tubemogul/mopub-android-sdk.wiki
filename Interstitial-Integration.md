@@ -1,6 +1,6 @@
 # Interstitial Integration for Android
 
-Interstitial ads are shown by instantiating a MoPubInterstitial object, registering your activity as an InterstitialAdListener, prefetching an ad, and then showing it if the prefetch was successful.
+Interstitial ads are shown by instantiating a `MoPubInterstitial` object, registering your activity as an `InterstitialAdListener`, prefetching an ad, and then showing it if the prefetch was successful.
 
 ## Basic integration
 #### 1. Add the source files to your project
