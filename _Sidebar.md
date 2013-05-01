@@ -1,4 +1,5 @@
-**[[Getting Started|Getting-Started]]**
+**[[Home]]**
+**[[Getting Started]]**
 
 **Integrating the MoPub SDK**
   - [[Integrating Banner Ads|Banner-Integration]]
