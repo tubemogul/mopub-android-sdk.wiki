@@ -58,8 +58,7 @@ public class ExampleActivity extends Activity implements InterstitialAdListener 
         super.onDestroy();
     }
 
-    // Other code...
-
+    // InterstitialAdListener methods
     @Override
     public void onInterstitialLoaded(MoPubInterstitial interstitial) {
         if (interstitial.isReady()) {
