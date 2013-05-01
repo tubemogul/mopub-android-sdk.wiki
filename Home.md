@@ -3,7 +3,7 @@
 ### [[Getting Started|Getting-Started]]
 ### Integrating the MoPub SDK
   
-  - [[Integrating Banner Ads|Banner-Integration]
+  - [[Integrating Banner Ads|Banner-Integration]]
   - [[Integrating Interstitial Ads|Interstitial-Integration]]
   - [[Conversion Tracking|Conversion-Tracking]]
 
