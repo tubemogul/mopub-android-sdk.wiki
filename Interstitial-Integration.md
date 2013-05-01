@@ -9,19 +9,23 @@ See the instructions on integrating the mopub-sdk library project: [[Getting Sta
 
 #### 2. Make sure to add the access controls to your AndroidManifest.xml file:
 
-Make sure to add the access controls to your AndroidManifest.xml file:
+Declare `com.mopub.mobileads.MoPubActivity`, `com.mopub.mobileads.MraidActivity`, and `com.mopub.mobileads.MraidBrowser` in your manifest.
 
 ```xml
-<application ...
-    <activity android:name="com.mopub.mobileads.MoPubActivity"
-     android:configChanges="keyboardHidden|orientation"/>
-...
+<activity android:name="com.mopub.mobileads.MoPubActivity" android:configChanges="keyboardHidden|orientation"/>
+<activity android:name="com.mopub.mobileads.MraidActivity" android:configChanges="keyboardHidden|orientation"/>
+<activity android:name="com.mopub.mobileads.MraidBrowser" android:configChanges="keyboardHidden|orientation"/>
+```
+
+Add the following permissions.
+
+```xml
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 ```
 `ACCESS_NETWORK_STATE` is needed for the SDK to detect network reachability.
-`ACCESS_COARSE_LOCATION` or `ACCESS_FINE_LOCATION` are only needed if you want the device to automatically send the user's location for targeting.
+`ACCESS_COARSE_LOCATION` or `ACCESS_FINE_LOCATION` are only needed if you want the device to automatically send the user's location for targeting. 
 
 #### 3. Create the interstitial ad and display it
 In your Activity class (the one from which you want to show the ad), declare a `MoPubInterstitial` instance variable, and instantiate it with an ad unit ID. You can then register your activity as the interstitial's `InterstitialAdListener`:
