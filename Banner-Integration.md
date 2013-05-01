@@ -1,6 +1,6 @@
 # Banner Integration for Android
 
-Simple ways to integrate the MoPub SDK into your Android projects.  For a complete example, check out the [[mopub-sample|https://github.com/mopub/mopub-android-sdk/tree/master/mopub-sample]].  
+Here are some simple ways to integrate the MoPub SDK into your Android projects. For a complete example, check out the [[mopub-sample|https://github.com/mopub/mopub-android-sdk/tree/master/mopub-sample]].  
 
 ## Basic integration
 
