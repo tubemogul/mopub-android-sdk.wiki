@@ -15,5 +15,4 @@ moPubView.loadAd();
 ```
 
 * Using the same key value pairs, target campaigns using the keyword targeting function in the __Advanced Targeting__ dropdown.
- * To target multiple keywords, use AND. If you want to use the OR clause, separate the keywords by a new line.
- * e.g. m_gender:m AND m_age:25
+* To target multiple keywords, use AND. If you want to use the OR clause, separate the keywords by a new line. (e.g. `m_gender:m AND m_age:25`)
