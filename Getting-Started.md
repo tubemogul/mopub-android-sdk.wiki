@@ -18,12 +18,12 @@ The recommended way to download the MoPub SDK is to check out a copy of the repo
 
 The MoPub Android SDK is a library project located in the mopub-sdk folder. It requires Android version 1.6 (Donut) or greater.
 
-1. Make sure the Android SDK files are in the same parent folder as your project.
-1. Import the mopub-android-sdk library project into your workspace by clicking __File > Import...__ and choosing __Existing Projects into Workspace__.
-1. Click __Browse...__ and select the Android/mopub-android-sdk folder. Then, click __Finish__.
-1. In the Eclipse __Package Explorer__, right-click your project folder and select __Properties__.
+1. Make sure the MoPub Android SDK files are in the same parent folder as your project.
+1. Import the mopub-sdk library project into your workspace by clicking __File > Import...__ and choosing __Existing Projects into Workspace__.
+1. Click __Browse...__ and select the mopub-sdk folder. Then, click __Finish__.
+1. To add it to your project, go to the Eclipse __Package Explorer__, right-click your project folder and select __Properties__.
 1. Choose __Android__ from the sidebar.
-1. Click __Add...__ under the __Library__ section, and select the mopub-android-sdk project.
+1. Click __Add...__ under the __Library__ section, and select the mopub-sdk project.
 
 If you plan to use AdMob or Millennial Media, you will need to integrate their SDKs natively. Detailed instructions for doing that can be found here:
 [Android Native SDK Integration](https://github.com/mopub/mopub-client/wiki/IntegrationHowToThirdPartyAndroid)
