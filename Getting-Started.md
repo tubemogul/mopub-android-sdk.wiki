@@ -16,7 +16,7 @@ The recommended way to download the MoPub SDK is to check out a copy of the repo
 
 ## Eclipse Integration
 
-The MoPub Android SDK is a library project located in the Android/mopub-android-sdk folder. It requires Android version 1.6 (Donut) or greater.
+The MoPub Android SDK is a library project located in the mopub-sdk folder. It requires Android version 1.6 (Donut) or greater.
 
 1. Make sure the Android SDK files are in the same parent folder as your project.
 1. Import the mopub-android-sdk library project into your workspace by clicking __File > Import...__ and choosing __Existing Projects into Workspace__.
