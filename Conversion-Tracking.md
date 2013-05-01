@@ -40,10 +40,10 @@ def mp_udid(raw_udid):
 # e.g. mp_udid("FC5C225A89A3ABA67A58A49B6020AA07") => "sha:CF95DB7F559BD1FC1ACC842135E2CA536C14F8AE"
 ```
 
-To verify that your implementation is correct, please call our test API at http://ads.mopub.com/m/mpid?udid=<RAW_DEVICE_ID>.
+To verify that your implementation is correct, please call our test API at `http://ads.mopub.com/m/mpid?udid=<RAW_DEVICE_ID>`.
 
-Then, whenever you want to us to track conversions for you, simply ping the URL http://ads.mopub.com/m/open?v=5&id=<ANDROID_PACKAGE_ID>&udid=<SHA1_HASHED_DEVICE_ID>.
+Then, whenever you want to us to track conversions for you, simply ping the URL `http://ads.mopub.com/m/open?v=5&id=<ANDROID_PACKAGE_ID>&udid=<SHA1_HASHED_DEVICE_ID>`.
 
-An example: To report a conversion for the GaiaGPS Lite application (https://market.android.com/details?id=com.trailbehind.android.gaiagps.lite) with raw device ID FC5C225A89A3ABA67A58A49B6020AA07, the conversion URL would be http://ads.mopub.com/m/open?v=5&id=com.trailbehind.android.gaiagps.lite&udid=sha:C1DD7436D4DFB48A7EF946FD6C987D9A356E51B5
+An example: To report a conversion for the GaiaGPS Lite application (`https://market.android.com/details?id=com.trailbehind.android.gaiagps.lite`) with raw device ID `FC5C225A89A3ABA67A58A49B6020AA07`, the conversion URL would be `http://ads.mopub.com/m/open?v=5&id=com.trailbehind.android.gaiagps.lite&udid=sha:C1DD7436D4DFB48A7EF946FD6C987D9A356E51B5`
 
 To maintain the accuracy of conversion data on our servers, please limit your conversion calls to one per unique UDID.
