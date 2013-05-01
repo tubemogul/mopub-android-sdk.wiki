@@ -1,7 +1,14 @@
-### [[Android Integration|IntegrationHowToAndroid]]
-* [[Banner Ads|Banner-Integration-For-Android]]
-* [[Interstitial Ads|Interstitial-Integration-For-Android]]
-* [[Conversion Tracking|AndroidConversionTracking]]
-* [[Custom Events|CustomEventsAndroid]]
-* [[Third-Party Ads|IntegrationHowToThirdPartyAndroid]]
-* [[Facebook Ads|Facebook-Ads]]
+**[[Getting Started|Getting-Started]]**
+
+**Integrating the MoPub SDK**
+  - [[Integrating Banner Ads|Banner-Integration-For-Android]]
+  - [[Integrating Interstitial Ads|Interstitial-Integration-For-Android]]
+  - [[Conversion Tracking|Conversion-Tracking]]
+
+**Integrating with Third Party Networks**
+  - [[Integrating Supported Ad Networks|Integrating-Third-Party-Ad-Networks]]
+  - [[Writing Custom Events|Custom-Events]]
+
+**Other**
+  - [[Facebook Ads|Facebook-Ads]]
+  - [[Data Passing|Data-Passing]]
