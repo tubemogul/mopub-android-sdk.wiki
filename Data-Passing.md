@@ -5,7 +5,7 @@ Android will automatically pass over latitude and longitude coordinates, if avai
 ## Passing Keywords
 
 Pass the keywords from your app to MoPub as a comma-separated list in the ad view.
-They should be in the format of key value pairs (e.g. m_age:24). You can use any characters except for "&" and "="
+They should be in the format of key value pairs (e.g. m_age:24). You can use any characters except "&" and "="
 
 ```java
 MoPubView mpv = (MoPubView) findViewById(R.id.adview);
