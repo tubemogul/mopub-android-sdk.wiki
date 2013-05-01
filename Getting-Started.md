@@ -30,7 +30,12 @@ The MoPub Android SDK is a library project located in the mopub-sdk folder. It r
 
 3.    To add it to your project, go to the Eclipse __Package Explorer__, right-click your project folder and select __Properties__.
 4.    Choose __Android__ from the sidebar.
+
+    ![image](images/add_sdk_to_app_1.png)
+
 5.    Click __Add...__ under the __Library__ section, and select the mopub-sdk project.
+
+    ![image](images/add_sdk_to_app_2.png)
 
 If you plan to use AdMob or Millennial Media, you will need to integrate their SDKs natively. Detailed instructions for doing that can be found here: [[Integrating Third Party Ad Networks]]
 
