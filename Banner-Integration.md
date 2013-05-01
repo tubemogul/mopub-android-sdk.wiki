@@ -46,21 +46,21 @@ Add the following code snippet into your Activity:
 
 ```java
 // Declare an instance variable for your MoPubView.
-private MoPubView mAdView;
+private MoPubView moPubView;
 ```
 
 Add the following code snippet in your Activity's `onCreate()` method:
 
 ```java
-mAdView = (MoPubView) findViewById(R.id.adview);
-mAdView.setAdUnitId("xxxxxxxxxxx"); // Enter your Ad Unit ID from www.mopub.com
-mAdView.loadAd();
+moPubView = (MoPubView) findViewById(R.id.adview);
+moPubView.setAdUnitId("xxxxxxxxxxx"); // Enter your Ad Unit ID from www.mopub.com
+moPubView.loadAd();
 ```
 
 Add the following code snippet in your Activity's `onDestroy()` method:
 
 ```java
-mAdView.destroy();
+moPubView.destroy();
 ```
 
 ## Listener interface
@@ -101,7 +101,7 @@ public class ExampleActivity extends Activity implements BannerAdListener {
 and then pass your Activity to the MoPubView:
 
 ```java
-mAdView.setBannerAdListener(this);
+moPubView.setBannerAdListener(this);
 ```
 
 ## Refreshing Ads
