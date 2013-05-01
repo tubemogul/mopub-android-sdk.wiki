@@ -110,4 +110,4 @@ The AdView will automatically refresh an ad unit at a time interval specified vi
 
 ## Note
 
-Eclipse sometimes likes to add an "import android.R" statement at the top of your files that use resources, especially when you ask Eclipse to sort or otherwise manage imports. This may cause your build to break. If it does, look for these erroneous import statements and delete them.
+Eclipse sometimes adds an `import android.R` statement at the top of your files that use resources, especially when you ask Eclipse to sort or otherwise manage imports. This may cause your build to break. If it does, look for these erroneous import statements and delete them.
