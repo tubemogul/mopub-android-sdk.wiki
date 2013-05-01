@@ -58,15 +58,9 @@ The localExtras Map can be set anywhere in your application code by calling `MoP
 
 The serverExtras Map is populated with data entered in the MoPub web interface. Specifically, after navigating to the Custom Native Network edit page, you can select the "Custom Class" column and enter a JSON object with String keys and values in the Data field (e.g. `{"id": "12345", "foo": "bar"}`). This is particularly useful for passing down third-party Network IDs without making changes to your application code.
 
-## Sample Custom Event Classes
+## Existing Custom Event Classes
 
-For your convenience, we have included several examples of Custom Event classes written for popular third-party networks. You may copy the following files from the `Android/extras/src/com/mopub/mobileads/customeventclasses/` directory and place them in your project with minimal modification:
-
-`ChartboostInterstitial.java`  
-`GreystripeBanner.java`  
-`GreystripeInterstitial.java`  
-`InMobiBanner.java`  
-`InMobiInterstitial.java`  
+We have implemented support for several third-party networks using the Custom Event framework. They can be found in the `/extras/src/com/mopub/mobileads/customeventclasses/` directory and can be used as a starting point for your own Custom Event implementations.
 
 ***
 
