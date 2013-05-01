@@ -5,7 +5,7 @@ Interstitial ads are shown by instantiating a MoPubInterstitial object, register
 ## Basic integration
 #### 1. Add the source files to your project
 
-See the instructions on integrating the mopub-android-sdk library project: [GettingStarted].
+See the instructions on integrating the mopub-sdk library project: [[Getting Started]].
 
 #### 2. Make sure to add the access controls to your AndroidManifest.xml file:
 
