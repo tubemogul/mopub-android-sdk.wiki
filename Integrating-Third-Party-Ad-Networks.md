@@ -16,7 +16,7 @@ The `extras/com/mopub/mobileads/networkadapters` and `extras/com/mopub/mobileads
 * Google AdMob
  * banner ads (`GoogleAdMobAdapter.java`)
  * interstitial ads (`GoogleAdMobInterstitialAdapter.java`)
-* Millennial Media (__minimum SDK version requirement: 5.0__)
+* Millennial Media ( **minimum Millennial SDK version requirement: 5.0** )
  * banner ads (`MillennialBanner.java`)
  * interstitial ads (`MillennialInterstitial.java`)
 * Chartboost
