@@ -1,6 +1,6 @@
 # Banner Integration for Android
 
-Simple ways to integrate the MoPub SDK into your Android projects.  Check out the [[mopub-sample|https://github.com/mopub/mopub-android-sdk/tree/master/mopub-sample]] example for a complete sample.  
+Simple ways to integrate the MoPub SDK into your Android projects.  For a complete example, check out the [[mopub-sample|https://github.com/mopub/mopub-android-sdk/tree/master/mopub-sample]].  
 
 ## Basic integration
 
@@ -110,4 +110,4 @@ The AdView will automatically refresh an ad unit at a time interval specified vi
 
 ## Note
 
-Eclipse sometimes likes to add an "import android.R" statement at the top of your files that use resources, especially when you ask Eclipse to sort or otherwise manage imports. This will cause yourmake to break. Look out for these erroneous import statements and delete them.
+Eclipse sometimes likes to add an "import android.R" statement at the top of your files that use resources, especially when you ask Eclipse to sort or otherwise manage imports. This may cause your build to break. If it does, look for these erroneous import statements and delete them.
