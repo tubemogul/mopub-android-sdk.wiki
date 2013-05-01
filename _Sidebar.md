@@ -1,8 +1,8 @@
 **[[Getting Started|Getting-Started]]**
 
 **Integrating the MoPub SDK**
-  - [[Integrating Banner Ads|Banner-Integration-For-Android]]
-  - [[Integrating Interstitial Ads|Interstitial-Integration-For-Android]]
+  - [[Integrating Banner Ads|Banner-Integration]]
+  - [[Integrating Interstitial Ads|Interstitial-Integration]]
   - [[Conversion Tracking|Conversion-Tracking]]
 
 **Integrating with Third Party Networks**
