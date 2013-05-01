@@ -37,8 +37,8 @@ The MoPub Android SDK is a library project located in the mopub-sdk folder. It r
 
     ![image](images/add_sdk_to_app_2.png)
 
-If you plan to use AdMob or Millennial Media, you will need to integrate their SDKs natively. Detailed instructions for doing that can be found here: [[Integrating Third Party Ad Networks]]
+If you plan to use a third-party ad network (such as AdMob or Millennial Media), you will need to integrate their SDKs natively. Detailed instructions for doing that can be found here: [[Integrating Third Party Ad Networks]].
 
 ## Displaying Ads
 
-Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the [[Banner Ads|Banner Integration]] or [[Interstitial Ads|Interstitial Integration]] pages.
+Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the [[Banner Ad|Banner Integration]] or [[Interstitial Ad|Interstitial Integration]] pages.
