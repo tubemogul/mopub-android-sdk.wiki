@@ -1,5 +1,3 @@
-## Custom Event Classes for Android
-
 Custom events allow you to support native ad networks not bundled with the MoPub SDK, or to execute any of your application code from the MoPub web interface.
 
 ## Quick Start for Banners
