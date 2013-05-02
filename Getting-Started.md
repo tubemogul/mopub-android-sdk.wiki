@@ -8,11 +8,17 @@ Here are the basic integration steps:
 2. Add our SDK to your Eclipse project.
 3. Create ad units in your app.
 
-## Download the Files
+## Download the MoPub Android SDK
 
-The recommended way to download the MoPub SDK is to check out a copy of the repository through git:
+The MoPub SDK is distributed as source code that you must include in your application.  MoPub provides two prepackaged archives of source code:
 
-    git clone git://github.com/mopub/mopub-android-sdk.git
+- **[MoPub Android Full SDK.zip](https://s3.amazonaws.com/mopub-android-sdk/mopub-android-full-sdk.zip)**
+  
+  Includes everything you need to serve HTML and MRAID MoPub advertisiments *and* built-in support for two major third party ad networks - [Google AdMob](http://www.google.com/ads/admob/), and [Millennial Media](http://www.millennialmedia.com/) - including the required third party binaries.
+
+- **[MoPub Android Base SDK.zip](https://s3.amazonaws.com/mopub-android-sdk/mopub-android-base-sdk.zip)**
+
+  Includes everything you need to serve HTML and MRAID MoPub advertisements.  No third party ad networks are included.
 
 ## Eclipse Integration
 
@@ -38,6 +44,14 @@ The MoPub Android SDK is a library project located in the mopub-sdk folder. It r
     ![image](images/add_sdk_to_app_2.png)
 
 If you plan to use a third-party ad network (such as AdMob or Millennial Media), you will need to integrate their SDKs natively. Detailed instructions for doing that can be found here: [[Integrating Third Party Ad Networks]].
+
+## Using the GitHub Repository Source Code
+
+While the bundled zips are the preferred method to install the MoPub SDK you can, instead, clone the git repository:
+
+	git clone git://github.com/mopub/mopub-android-sdk.git
+
+The installation instructions are similar to the ones outlined above for the zip archives.  To install the base SDK you must import the `mopub-sdk` folder as an existing project into the workspace.
 
 ## Displaying Ads
 
