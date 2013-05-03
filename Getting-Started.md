@@ -58,7 +58,7 @@ While the bundled zips are the preferred method to install the MoPub SDK you can
 
 	git clone git://github.com/mopub/mopub-android-sdk.git
 
-The installation instructions are similar to the ones outlined above for the zip archives. To install the base SDK you must import the `mopub-sdk` folder as an existing project into the workspace. This is equivalent to using the `mopub-android-base-sdk.zip` bundle described above. If you plan to use a third-party ad network, you will need to integrate its SDK natively. Detailed instructions for doing that can be found here: [[Integrating Third Party Ad Networks]].
+The installation instructions are similar to the ones outlined above for the zip archives. To install the base SDK you must import the `mopub-sdk` folder as an existing project into the workspace. This is equivalent to using the `mopub-android-base-sdk.zip` bundle described above. If you plan to use a third-party ad network, you will need to integrate its SDK natively. Detailed instructions for doing so can be found here: [[Integrating Third Party Ad Networks]].
 
 ## Displaying Ads
 
