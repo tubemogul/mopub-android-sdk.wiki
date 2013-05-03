@@ -16,19 +16,23 @@ The MoPub SDK is distributed as source code that you must include in your applic
   
   Includes everything you need to serve HTML and MRAID MoPub advertisiments *and* built-in support for two major third-party ad networks - [Google AdMob](http://www.google.com/ads/admob/) and [Millennial Media](http://www.millennialmedia.com/) - including the required third party binaries.
 
-  Some changes will be required in your Android manifest to support the bundled third-party ad networks. You will need to add the following lines to the `application` section.
+  Some changes will be required in your Android manifest to support the bundled third-party ad networks.
 
-  ```xml
-  <activity android:name="com.mopub.mobileads.MoPubActivity"        android:configChanges="keyboardHidden|orientation"/>
-  <activity android:name="com.mopub.mobileads.MraidActivity" android:configChanges="keyboardHidden|orientation"/>
-  <activity android:name="com.mopub.mobileads.MraidBrowser" android:configChanges="keyboardHidden|orientation"/>
-  <activity android:name="com.google.ads.AdActivity" android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
-  ```
+    Declare the following permissions:
 
   ```xml
   <uses-permission android:name="android.permission.INTERNET" />
   <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
   <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+  ```
+
+  Declare the following activities:
+
+  ```xml
+  <activity android:name="com.mopub.mobileads.MoPubActivity" android:configChanges="keyboardHidden|orientation"/>
+  <activity android:name="com.mopub.mobileads.MraidActivity" android:configChanges="keyboardHidden|orientation"/>
+  <activity android:name="com.mopub.mobileads.MraidBrowser" android:configChanges="keyboardHidden|orientation"/>
+  <activity android:name="com.google.ads.AdActivity" android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
   ```
 
 - **[MoPub Android Base SDK.zip](https://s3.amazonaws.com/mopub-android-sdk/mopub-android-base-sdk.zip)**
