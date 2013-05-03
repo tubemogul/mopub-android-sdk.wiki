@@ -34,11 +34,8 @@ The MoPub SDK is distributed as source code that you must include in your applic
   <activity android:name="com.mopub.mobileads.MraidActivity" android:configChanges="keyboardHidden|orientation"/>
   <activity android:name="com.mopub.mobileads.MraidBrowser" android:configChanges="keyboardHidden|orientation"/>
   <activity android:name="com.google.ads.AdActivity" android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
-  <activity android:name="com.millennialmedia.android.MMActivity"
-  android:theme="@android:style/Theme.Translucent.NoTitleBar" 
-  android:configChanges="keyboardHidden|orientation|keyboard" ></activity>
-  <activity android:name="com.millennialmedia.android.VideoPlayer"
-  android:configChanges="keyboardHidden|orientation|keyboard" ></activity>
+  <activity android:name="com.millennialmedia.android.MMActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:configChanges="keyboardHidden|orientation|keyboard" />
+  <activity android:name="com.millennialmedia.android.VideoPlayer" android:configChanges="keyboardHidden|orientation|keyboard" />
   ```
 
 - **[MoPub Android Base SDK.zip](https://s3.amazonaws.com/mopub-android-sdk/mopub-android-base-sdk.zip)**
