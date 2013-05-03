@@ -54,7 +54,7 @@ The MoPub Android SDK archive contains a library project called `mopub-sdk`. It 
 
 ## Updating your Android Manifest
 
-Your AndroidManifest.xml will need to be updated in order to complete the SDK integration. Add the following permissions and activity declarations according to which bundle you have chosen to integrate.
+Your AndroidManifest.xml will need to be updated in order to complete the SDK integration. Add the following permissions and activity declarations according to the bundle you are integrating.
 
 ### Full Bundle:
 
