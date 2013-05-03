@@ -22,24 +22,33 @@ The MoPub SDK is distributed as source code that you must include in your applic
 
 ## Eclipse Integration
 
-The MoPub Android SDK is a library project located in the mopub-sdk folder. It requires Android version 1.6 (Donut) or greater.
+The MoPub Android SDK archive contains a library project called `mopub-sdk`. It requires Android version 1.6 (Donut) or greater.
 
-1.    Import the mopub-sdk library project into your workspace by clicking __File > Import...__ and choosing __Existing Projects into Workspace__.
+1.    Import the mopub-sdk archive into your workspace by clicking __File > Import...__ and choosing __Existing Projects into Workspace__.
 
     ![image](images/import_sdk_1.png)
+
+2.    Click the __Select Archive File__ button then click __Browse...__
+
     ![image](images/import_sdk_2.png)
 
-2.    Click __Browse...__ and select the mopub-sdk folder. Then, click __Open__.
+3.    Select the mopub-sdk archive file. Then, click __Open__.
 
     ![image](images/import_sdk_3.png)
+
+4.    ...then __Finish__.  
+
     ![image](images/import_sdk_4.png)
 
-3.    To add it to your project, go to the Eclipse __Package Explorer__, right-click your project folder and select __Properties__.
-4.    Choose __Android__ from the sidebar.
+## Adding the SDK to Your Project
+
+1.    Go to the Eclipse __Package Explorer__, right-click your project folder and select __Properties__.
+
+2.    Choose __Android__ from the sidebar.
 
     ![image](images/add_sdk_to_app_1.png)
 
-5.    Click __Add...__ under the __Library__ section, and select the mopub-sdk project.
+3.    Click __Add...__ under the __Library__ section, and select the mopub-sdk project.
 
     ![image](images/add_sdk_to_app_2.png)
 
@@ -51,7 +60,7 @@ While the bundled zips are the preferred method to install the MoPub SDK you can
 
 	git clone git://github.com/mopub/mopub-android-sdk.git
 
-The installation instructions are similar to the ones outlined above for the zip archives.  To install the base SDK you must import the `mopub-sdk` folder as an existing project into the workspace.
+The installation instructions are similar to the ones outlined above for the zip archives. To install the base SDK you must import the `mopub-sdk` folder as an existing project into the workspace.
 
 ## Displaying Ads
 
