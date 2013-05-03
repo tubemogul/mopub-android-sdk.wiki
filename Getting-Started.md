@@ -54,7 +54,7 @@ The MoPub Android SDK archive contains a library project called `mopub-sdk`. It 
 
 ## Updating your AndroidManifest.xml
 
-  ### Full Bundle:
+### Full Bundle:
 
   Declare the following permissions:
 
@@ -76,7 +76,7 @@ The MoPub Android SDK archive contains a library project called `mopub-sdk`. It 
   <activity android:name="com.millennialmedia.android.VideoPlayer" android:configChanges="keyboardHidden|orientation|keyboard" />
   ```
 
-  ### Base Bundle:
+### Base Bundle:
 
   Declare the following permissions:
 
