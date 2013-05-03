@@ -54,9 +54,9 @@ The MoPub Android SDK archive contains a library project called `mopub-sdk`. It 
 
 ## Updating your AndroidManifest.xml
 
-    Full bundle:
+  ### Full Bundle:
 
-    Declare the following permissions:
+  Declare the following permissions:
 
   ```xml
   <uses-permission android:name="android.permission.INTERNET" />
@@ -76,16 +76,17 @@ The MoPub Android SDK archive contains a library project called `mopub-sdk`. It 
   <activity android:name="com.millennialmedia.android.VideoPlayer" android:configChanges="keyboardHidden|orientation|keyboard" />
   ```
 
-    Base bundle:
+  ### Base Bundle:
 
-    Declare the following permissions:
+  Declare the following permissions:
 
   ```xml
   <uses-permission android:name="android.permission.INTERNET" />
   <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
   <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
   ```
+
+  **Note:** `ACCESS_COARSE_LOCATION` or `ACCESS_FINE_LOCATION` are only needed if you want the device to automatically send the user's location for targeting.
 
   Declare the following activities:
 
