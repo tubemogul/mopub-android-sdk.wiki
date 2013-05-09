@@ -1,4 +1,4 @@
-The MoPub SDK can mediate any ad network through our server-to-server partners, adapters, and custom events capabilities. A full list of supported networks can be found [here](http://www.mopub.com/products/ad-network-mediation/).
+The MoPub SDK can mediate any ad network through our server-to-server partners and custom events capabilities. A full list of supported networks can be found [here](http://www.mopub.com/products/ad-network-mediation/).
 
 We offer 'plug-and-play' solutions for [AdMob](http://admob.com), [Chartboost](https://chartboost.com), and [Millennial Media](http://millennialmedia.com). To set these integrations up, follow these instructions.
 
@@ -8,13 +8,13 @@ We offer 'plug-and-play' solutions for [AdMob](http://admob.com), [Chartboost](h
 
 Our drop-in code allows you to serve a variety of ads without ever managing outside SDKs. However, if you still feel the need to integrate native ad networks such as Google AdMob or Millennial Media, we've provided an easy solution.
 
-#### 1. Add the network adapter files to your project
+#### 1. Add the custom event files to your project
 
-The `extras/com/mopub/mobileads/networkadapters` and `extras/com/mopub/mobileads/customeventclasses` folders contains a set of network adapters; simply copy the ones you want into `com.mopub.mobileads` in your `src/` directory. Currently, our SDK supports the following third-party ad types:
+The `extras/com/mopub/mobileads` folder contains a set of custom events; simply copy the ones you want into `com.mopub.mobileads` in your `src/` directory. Currently, our SDK supports the following third-party ad types:
 
 * Google AdMob
- * banner ads (`GoogleAdMobAdapter.java`)
- * interstitial ads (`GoogleAdMobInterstitialAdapter.java`)
+ * banner ads (`GoogleAdMobBanner.java`)
+ * interstitial ads (`GoogleAdMobInterstitial.java`)
 * Millennial Media ( **minimum Millennial SDK version requirement: 5.0** )
  * banner ads (`MillennialBanner.java`)
  * interstitial ads (`MillennialInterstitial.java`)
