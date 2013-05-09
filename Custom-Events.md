@@ -2,7 +2,7 @@ Custom events allow you to support native ad networks not bundled with the MoPub
 
 ## Quick Start for Banners
 
-1.    Create a subclass of `CustomEventBanner` in your application.
+1.    Create a subclass of `CustomEventBanner` in the `com.mopub.mobileads` package of your application.
 
 2.    Override the `loadAd(Context, CustomEventBannerListener, Map<String, Object>, Map<String, String>)` method and implement code that requests an ad.
 
@@ -17,15 +17,13 @@ Custom events allow you to support native ad networks not bundled with the MoPub
 
 6.    (Optional) Override the `onInvalidate()` method of `CustomEventBanner` if your custom event requires any sort of cleanup.
 
-7.    Finally, on the MoPub web interface, create a network with the "Custom Native Network" type. Place the fully-qualified class name of your custom event (e.g. `com.company.project.YourCustomEventBanner`) in the "Custom Class" column.
+7.    Finally, on the MoPub web interface, create a network with the "Custom Native Network" type. Place the fully-qualified class name of your custom event (e.g. `com.mopub.mobileads.YourCustomEventBanner`) in the "Custom Class" column.
 
     Once you've completed these steps, the MoPub SDK will be able to cause your `CustomEventBanner` subclass to be instantiated at the proper time while your application is running. You do not need to instantiate any of these subclasses in your application code. **Note:** the MoPub SDK will cause a new `CustomEventBanner` object to be instantiated on every ad call, so you can safely make changes to the custom event object's internal state between calls.
 
-**Note:** You may get a ClassNotFoundException if your application extends Activity or has a specified name in the manifest.  You can avoid the error if you move the custom event file into the MoPub SDK folder (e.g. `com.mopub.mobileads.YourAdapterName`).
-
 ## Quick Start for Interstitials
 
-1.    Create a subclass of `CustomEventInterstitial` in your application.
+1.    Create a subclass of `CustomEventInterstitial` in the `com.mopub.mobileads` package of your application.
 
 2.    Override the `loadInterstitial(Context, CustomEventInterstitialListener, Map<String, Object>, Map<String, String>)` method and implement code that requests an interstitial.
 
@@ -44,7 +42,7 @@ Custom events allow you to support native ad networks not bundled with the MoPub
 
 7.    (Optional) Override the `onInvalidate()` method of `CustomEventInterstitial` if your custom event requires any sort of cleanup.
 
-8.    Finally, on the MoPub web interface, create a network with the "Custom Native Network" type. Place the fully-qualified class name of your custom event (e.g. `com.company.project.YourCustomEventInterstitial`) in the "Custom Class" column.
+8.    Finally, on the MoPub web interface, create a network with the "Custom Native Network" type. Place the fully-qualified class name of your custom event (e.g. `com.mopub.mobileads.YourCustomEventInterstitial`) in the "Custom Class" column.
 
     Once you've completed these steps, the MoPub SDK will be able to cause your `CustomEventInterstitial` subclass to be instantiated at the proper time while your application is running. You do not need to instantiate any of these subclasses in your application code. **Note:** the MoPub SDK will cause a new `CustomEventInterstitial` object to be instantiated on every ad call, so you can safely make changes to the custom event object's internal state between calls.
 
@@ -58,7 +56,7 @@ The serverExtras Map is populated with data entered in the MoPub web interface. 
 
 ## Existing Custom Event Classes
 
-We have implemented support for several third-party networks using the Custom Event framework. They can be found in the `extras/src/com/mopub/mobileads/customeventclasses/` directory and can be used as a starting point for your own Custom Event implementations.
+We have implemented support for several third-party networks using the Custom Event framework. They can be found in the `extras/src/com/mopub/mobileads` directory and can be used as a starting point for your own Custom Event implementations.
 
 ***
 
