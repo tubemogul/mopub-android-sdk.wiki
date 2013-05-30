@@ -51,6 +51,19 @@ The MoPub Android SDK archive contains a library project called `mopub-sdk`. It 
 3.    Click __Add...__ under the __Library__ section, and select the mopub-sdk project.
 
     ![image](images/add_sdk_to_app_2.png)
+    
+## Adding Ad Network Libraries to Your Project
+  If you are using the full bundle you will need to add the Jar files for the supported ad networks to the build path of your project.
+    
+1.    Go to the Eclipse __Package Explorer__, right-click your project folder and select __Properties__.
+
+2.    Choose __Java Build Path__ from the sidebar.
+
+    ![image](images/build_path_annotated.png)
+
+3.    Click __Add Jars__, open the __mopub-sdk/libs__ section of the tree and add all of the files it contains.
+
+    ![image](images/jar_selection_annotated.png)
 
 ## Updating your Android Manifest
 
